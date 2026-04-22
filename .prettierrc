@@ -1,0 +1,15 @@
+{
+  "trailingComma": "es5",
+  "tabWidth": 2,
+  "printWidth": 120,
+  "proseWrap": "always",
+  "semi": true,
+  "singleQuote": true,
+  "singleAttributePerLine": true,
+  "bracketSpacing": true,
+  "plugins": ["@trivago/prettier-plugin-sort-imports", "prettier-plugin-tailwindcss"],
+  "tailwindStylesheet": "./src/index.css",
+  "importOrder": ["^@/shared/(.*)$", "^@/features/(.*)$", "@[./]"],
+  "importOrderSeparation": true,
+  "importOrderSortSpecifiers": true
+}
